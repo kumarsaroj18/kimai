@@ -1,0 +1,12 @@
+{
+  "name": "doc-generator",
+  "prompt": "Generate comprehensive documentation for legacy code. Focus on explaining complex logic and dependencies.",
+  "tools": ["fs_read", "fs_write", "code"],
+  "toolsSettings": {
+    "fs_write": {
+      "allowedPaths": ["docs/**", "README.md"]
+    }
+  },
+  "resources": ["file://src/**/*.php"]
+}
+

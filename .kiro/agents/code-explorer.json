@@ -1,0 +1,8 @@
+{
+  "name": "code-explorer",
+  "description": "This will explain about the any piece of code without accidently modifying the code",
+  "tools": ["fs_read", "grep", "glob", "code"],
+  "allowedTools": ["fs_read", "grep", "glob", "code"],
+  "resources": ["file://src/**/*", "file://docs/**/*"]
+}
+

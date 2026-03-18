@@ -1,0 +1,11 @@
+{
+  "name": "dependency-analyzer",
+  "prompt": "Analyze dependencies, identify circular references, and map service relationships.",
+  "tools": ["fs_read", "grep", "code"],
+  "resources": [
+    "file://composer.json",
+    "file://config/services.yaml",
+    "file://src/**/*.php"
+  ]
+}
+
